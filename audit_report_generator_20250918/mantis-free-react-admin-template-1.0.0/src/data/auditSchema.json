@@ -1,0 +1,50 @@
+{
+  "id": "string",
+  "nomRapport": "string",
+  "dateCreation": "string (ISO 8601)",
+  "periodeAudit": {
+    "type": "string (mensuel, trimestriel, semestriel, annuel, personnalisé)",
+    "dateDebut": "string (ISO 8601, si personnalisé)",
+    "dateFin": "string (ISO 8601, si personnalisé)"
+  },
+  "axesAudit": [
+    {
+      "nomAxe": "string (ex: Audit technique, Check sécurité, etc.)",
+      "description": "string",
+      "kpis": [
+        {
+          "nom": "string",
+          "valeur": "string",
+          "unite": "string (ex: %, ms, score)"
+        }
+      ],
+      "pointsForts": [
+        {
+          "description": "string",
+          "preuve": "string (ex: URL, capture d'écran)"
+        }
+      ],
+      "bugs": [
+        {
+          "description": "string",
+          "impact": "string (ex: faible, moyen, élevé)",
+          "criticite": "string (ex: mineur, majeur, bloquant)",
+          "recommandation": "string"
+        }
+      ],
+      "propositionsAmelioration": [
+        {
+          "description": "string",
+          "priorite": "string (ex: faible, moyenne, élevée)",
+          "estimationEffort": "string (ex: court, moyen, long terme)"
+        }
+      ]
+    }
+  ],
+  "elementsReassurance": {
+    "temoignagesAvisClients": "boolean",
+    "certificationsLabelsQualite": "boolean",
+    "politiqueConfidentialiteSecurite": "boolean",
+    "autresElements": "string"
+  }
+}
